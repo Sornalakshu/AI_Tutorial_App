@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Lumina AI - Personal Academic Accelerator",
+  "description": "A high-end, professional landing page for an AI tutoring platform that leverages Gemini 3 Pro to provide personalized learning experiences.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
